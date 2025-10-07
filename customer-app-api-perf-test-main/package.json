@@ -1,0 +1,22 @@
+{
+  "name": "customer-app-api-perf-test",
+  "version": "1.0.0",
+  "description": "- [Project Description](#project-description)\r - [Getting Started](#getting-started)\r   - [GitHub Settings](#github-settings)\r   - [GitHub Actions](#github-actions)\r   - [Prerequisites](#prerequisites)\r   - [Installation](#installation)\r - [Usage](#usage)\r - [Configuration](#configuration)\r - [Contributing](#contributing)\r - [Contact Information](#contact-information)",
+  "main": "index.js",
+  "type": "module",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "token-gen": "node token-generator.js",
+    "test": "k6 run --no-usage-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "dotenv": "^16.5.0"
+  }
+}

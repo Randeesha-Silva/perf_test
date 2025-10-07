@@ -1,0 +1,44 @@
+# EditorConfig is awesome: https://EditorConfig.org
+
+# Top-most EditorConfig file
+root = true
+
+# Set default encoding and style for all files
+[*]
+indent_style = space
+indent_size = 4
+end_of_line = lf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Match specific file types
+[*.md]
+max_line_length = off
+trim_trailing_whitespace = false
+
+[*.json]
+indent_size = 2
+
+[*.yml, *.yaml]
+indent_size = 2
+
+# Configuration for Python files
+[*.py]
+indent_size = 4
+
+# Configuration for JavaScript files
+[*.js, *.ts]
+indent_size = 2
+
+# Configuration for HTML files
+[*.html]
+indent_size = 2
+
+# Configuration for CSS files
+[*.css, *.scss]
+indent_size = 2
+
+# Special rule for Makefiles
+[Makefile]
+indent_style = tab
